@@ -1,0 +1,7 @@
+{
+  "name": "novitckii-edit",
+  "version": "1.0.0",
+  "description": "11 talking-head editing skills (/explainer, /ranking-list, /storytelling, /split-screen...). Needs bash, ffmpeg, Node 22+, Python 3.9+, Groq key: macOS/Linux/WSL only. Source: artemnovitckii/claude-editing-skills (MIT).",
+  "author": { "name": "Artem Novitckii (packaged by Châu Hồng Hải)" },
+  "license": "MIT"
+}

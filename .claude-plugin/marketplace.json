@@ -1,0 +1,22 @@
+{
+  "name": "hai-skills",
+  "owner": { "name": "Châu Hồng Hải" },
+  "metadata": { "description": "Skill video & motion graphics dùng chung cho Mac và Windows" },
+  "plugins": [
+    {
+      "name": "charlie-motion",
+      "source": "./plugins/charlie-motion",
+      "description": "15 skill motion graphics: launch video, explainer, chart, title sequence, reel export. Chạy được cả Mac và Windows."
+    },
+    {
+      "name": "bart-motion",
+      "source": "./plugins/bart-motion",
+      "description": "6 skill: explainer, motion b-roll cho video talking-head, sound effects, object separation. Chạy được cả Mac và Windows."
+    },
+    {
+      "name": "novitckii-edit",
+      "source": "./plugins/novitckii-edit",
+      "description": "11 skill dựng talking-head (/explainer, /ranking-list, /storytelling...). Chỉ Mac/Linux/WSL: cần bash, ffmpeg, Node 22+, Python, Groq key."
+    }
+  ]
+}

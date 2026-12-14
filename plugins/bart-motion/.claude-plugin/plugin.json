@@ -1,0 +1,7 @@
+{
+  "name": "bart-motion",
+  "version": "1.0.0",
+  "description": "6 motion-graphics skills (explainers, motion b-roll, sound effects, object separation). Source: Barty-Bart/motion-graphics (MIT).",
+  "author": { "name": "Bart (packaged by Châu Hồng Hải)" },
+  "license": "MIT"
+}
